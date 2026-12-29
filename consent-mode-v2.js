@@ -1,9 +1,3 @@
-/**
- * Consent Mode v2 & LFPDPPP Framework | TAVARDT México
- * Technical Standard: Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), Reglamento de la LFPDPPP (Art. 14) y Lineamientos del Aviso de Privacidad
- * Engineered by TAVARDT (https://ag.tavardt.com/mx/)
- */
-
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(root);

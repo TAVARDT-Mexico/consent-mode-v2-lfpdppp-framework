@@ -11,7 +11,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), Reglamento de la LFPDPPP (Art. 14) y Lineamientos del Aviso de Privacidad — zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), Reglamento de la LFPDPPP (Art. 14) y Lineamientos del Aviso de Privacidad: zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
 ***
 
@@ -27,7 +27,7 @@ npx @tavardt-mx/consent-mode-v2-framework https://ag.tavardt.com/mx/
 
 ```text
 ==============================================================
-  TAVARDT México — Auditor Consent Mode v2 & LFPDPPP
+  TAVARDT: Auditor Consent Mode v2 & LFPDPPP
 ==============================================================
   Objetivo:  https://ag.tavardt.com/mx/
   Puntuación:   [####################] 100/100 (Nota A+)

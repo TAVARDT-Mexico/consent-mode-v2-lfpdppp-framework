@@ -7,7 +7,7 @@ const { auditHtml, auditUrl, formatMarkdown } = require('../lib/auditor');
 
 function printHelp() {
   console.log(`
-TAVARDT México — Auditor Consent Mode v2 & LFPDPPP
+TAVARDT: Auditor Consent Mode v2 & LFPDPPP
 
 Uso:
   npx @tavardt-mx/consent-mode-v2-framework <url-or-html-file> [options]
@@ -29,11 +29,11 @@ function printScorecard(report) {
   const bar = '#'.repeat(barFilled) + '-'.repeat(20 - barFilled);
   console.log('');
   console.log('==============================================================');
-  console.log('  TAVARDT México — Auditor Consent Mode v2 & LFPDPPP');
+  console.log('  TAVARDT: Auditor Consent Mode v2 & LFPDPPP');
   console.log('==============================================================');
   console.log(`  Objetivo:  ${report.url}`);
   console.log(`  Puntuación:   [${bar}] ${report.score}/100 (Nota ${report.grade})`);
-  console.log(`  Estado:  ${report.compliant ? "CONFORME (>= 80)" : "ATENCIÓN — RIESGO REGULATORIO / ADS (< 80)"}`);
+  console.log(`  Estado:  ${report.compliant ? "CONFORME (>= 80)" : "ATENCIÓN: RIESGO REGULATORIO / ADS (< 80)"}`);
   console.log('--------------------------------------------------------------');
   for (const c of report.checks) {
     const badge = c.passed ? '[OK]   ' : '[FAIL] ';

@@ -1,6 +1,6 @@
-name: 'TAVARDT México — Consent Mode v2 & LFPDPPP Auditor'
+name: 'TAVARDT: Consent Mode v2 & LFPDPPP Auditor'
 description: 'Audits URLs or HTML files for Google Consent Mode v2, pre-consent pixel blocking, and LFPDPPP compliance.'
-author: 'TAVARDT México'
+author: 'TAVARDT'
 branding:
   icon: 'shield'
   color: 'blue'
