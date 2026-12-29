@@ -18,8 +18,8 @@
 
 Valide la implementación utilizando la suite de diagnósticos de TAVARDT:
 
-* [Consent Mode v2 & LFPDPPP Validator](https://tools.tavardt.com/mx/validador-consent-mode-v2-lfpdppp/)
-* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/mx/)
+* [Validador Consent Mode v2 & LFPDPPP](https://tools.tavardt.com/mx/validador-consent-mode-v2-lfpdppp/)
+* [TAVARDT Portal de Diagnósticos](https://tools.tavardt.com/mx/)
 
 ---
 

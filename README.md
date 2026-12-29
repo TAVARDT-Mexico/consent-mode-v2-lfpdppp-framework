@@ -7,11 +7,16 @@
 # Framework Consent Mode v2 & LFPDPPP (`@tavardt-mx/consent-mode-v2-framework`)
 
 [![CI](https://github.com/TAVARDT-Mexico/consent-mode-v2-lfpdppp-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-Mexico/consent-mode-v2-lfpdppp-framework/actions/workflows/ci.yml)
-[![TAVARDT Web Validator](https://img.shields.io/badge/TAVARDT-Web%20Validator-1e00ff.svg)](https://tools.tavardt.com/mx/validador-consent-mode-v2-lfpdppp/)
+[![TAVARDT Validador Web](https://img.shields.io/badge/TAVARDT-Validador%20Web-1e00ff.svg)](https://tools.tavardt.com/mx/validador-consent-mode-v2-lfpdppp/)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), Reglamento de la LFPDPPP (Art. 14) y Lineamientos del Aviso de Privacidad: zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), Reglamento de la LFPDPPP (Art. 14) y Lineamientos del Aviso de Privacidad: runtime en JavaScript sin dependencias + **Auditor CLI vía `npx`** + **GitHub Action**.
+
+## Requisitos Legales Locales
+
+" + "
+".join(f"* {it}" for it in r['checklist_items']) + "
 
 ***
 
@@ -87,7 +92,7 @@ Los píxeles sin soporte nativo de Consent Mode deben usar `type="text/plain"` y
 
 ```html
 <script type="text/plain" data-tavardt-consent="marketing">
-  fbq('init', 'YOUR_PIXEL_ID');
+  fbq('init', 'TU_PIXEL_ID');
   fbq('track', 'PageView');
 </script>
 ```
