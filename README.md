@@ -132,6 +132,30 @@ npm test
 
 ***
 
+## 5. Preguntas Frecuentes (FAQ Legal y Técnico en México)
+
+### 1. ¿Qué exige el Reglamento de la LFPDPPP (Art. 14) respecto a cookies y web beacons?
+
+Exige informar en el Aviso de Privacidad qué tecnologías de rastreo se utilizan, qué datos recaban y ofrecer un mecanismo claro y sencillo para deshabilitarlas antes o en cualquier momento de la navegación.
+
+### 2. ¿Cómo se vincula este framework con el Aviso de Privacidad Integral y Simplificado?
+
+El Aviso de Privacidad debe permanecer visible y accesible desde la primera pantalla, mientras `consent-mode-v2.js` mantiene `denied` las etiquetas de publicidad y analítica hasta obtener la manifestación de voluntad del titular.
+
+### 3. ¿Cómo respalda el runtime la revocación del consentimiento y los Derechos ARCO?
+
+La función `window.tavardtResetConsent()` permite al titular revocar de inmediato su autorización de rastreo, borrando la persistencia en `localStorage` y enviando `denied` a GTM.
+
+### 4. ¿Los píxeles de Meta, TikTok o LinkedIn se bloquean automáticamente?
+
+Debe declararlos con `type="text/plain" data-tavardt-consent="marketing"`. Así permanecerán inactivos en el HTML inicial hasta que `window.tavardtUpdateConsent({ marketing: true })` sea ejecutado.
+
+### 5. ¿Cómo validar el cumplimiento técnico en México antes de publicar cambios?
+
+Ejecute `npx @tavardt-mx/consent-mode-v2-framework https://su-sitio.com.mx --strict` o use la GitHub Action en su flujo de despliegue.
+
+***
+
 ## Enlaces Útiles
 
 * **Validador Web Gratuito (Navegador):** https://tools.tavardt.com/mx/validador-consent-mode-v2-lfpdppp/
